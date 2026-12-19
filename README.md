@@ -1,17 +1,40 @@
-## Hey Squad, I'm Shivam Yadav 👋
+# Hey, I'm Shivam Yadav 👋
 
- I'm a passionate blockchain developer with over 3 years of experience. I love designing and implementing innovative blockchain solutions and navigating the exciting world of decentralized systems. I'm all about staying updated with the latest advancements in blockchain technology and am dedicated to delivering impactful solutions. Let's connect and explore the future of blockchain together!
+### Head of Tech | Co-Founder & CTO | Blockchain Engineer
+
+I'm a blockchain engineer and product builder with **3+ years of experience** designing, developing, and scaling blockchain-powered applications.
+
+From architecting smart contracts and building DeFi ecosystems to developing full-stack Web3 platforms, mobile applications, and blockchain infrastructure, I enjoy turning complex technical ideas into real-world products.
+
+Currently, I'm:
+- 🚀 Leading technology and blockchain engineering at a stealth startup.
+- 🔗 Co-founding and building **EscrowLayer** as CTO.
+- ⚡ Working on scalable blockchain infrastructure, smart contract architecture, DeFi, and high-volume crypto transaction systems.
+
+### What I've Built
+- DeFi ecosystems — Tokens, Swapping, Staking & Liquidity Platforms.
+- NFT Marketplaces and Bitcoin Runes / BRC20 applications.
+- Blockchain infrastructure, transaction monitoring systems and automation bots.
+- Telegram Mini Apps, Web3 dashboards and React Native applications.
+- Decentralized applications and blockchain integrations.
+
+### Tech Stack
+**Blockchain:** Solidity, Ethereum, Hyperledger Fabric, Hyperledger Besu, Bitcoin, BRC20, Runes
+
+**Smart Contracts:** Hardhat, Foundry, Ethers.js, OpenZeppelin
+
+**Frontend:** React.js, Next.js, Vite, TypeScript, Tailwind CSS
+
+**Backend:** Node.js, Express.js, MongoDB
+
+**Other:** DeFi, Web3, Smart Contract Architecture, Telegram Bots, React Native
+
+---
+
+*I build things at the intersection of blockchain, finance, and technology. Always exploring what's next.*
 
 ![](https://komarev.com/ghpvc/?username=Shivamycodee&color=blue)
 
-
-<!-- <a href="https://github.com/Shivamycodee/github-readme-stats">
-  <img align="center" src="https://github-readme-stats-virid-gamma-17.vercel.app/api?username=Shivamycodee&show_icons=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&theme=tokyonight&rank_icon=github" height="400" width="400" />
-</a>
-
-<a href="https://github.com/Shivamycodee/convoychat">
-  <img align="center" src="https://github-readme-stats-virid-gamma-17.vercel.app/api/top-langs/?username=Shivamycodee&langs_count=12&layout=compact&hide_progress=true&theme=tokyonight" height="380" width="380" />
-</a> -->
 
 <br><br>
 
